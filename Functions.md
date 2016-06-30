@@ -13,7 +13,7 @@ todas as suas páginas.
 
 ## # 02. Adicionar um Favicon 
 
-// add a favicon to your
+`// Adicionando favicon`
 `function blog_favicon() {`
 `echo '<link rel="Shortcut Icon" type="image/x-icon" href="'.get_bloginfo('wpurl').'/favicon.ico" />';`
 `}`
@@ -28,7 +28,7 @@ todas as suas páginas.
 
 ## # 04. Mudar o logo no seu painel de controle 
 
-`//hook the administrative header output`
+`//Administrativo - cabeçalho de saida`
 `add_action('admin_head', 'my_custom_logo');`
 `function my_custom_logo() {`
 `echo '`
@@ -41,7 +41,7 @@ todas as suas páginas.
 ## # 05. Alterar o rodapé do painel de controle 
 
 `function remove_footer_admin () {`
-`echo 'Alimentado por <a href="http://www.wordpress.org" target="_blank">WordPress</a> | Desenhado por <a `href="http://www.wordpress-love.com" target="_blank">Wordpress</a> | WordPress Tutoriais: <a href="http://www.wordpress-`love.com" target="_blank">Wordpress Love</a></p>';`
+`echo 'Desinvolvido por <a href="http://www.evosix.com.br" target="_blank">EVOSIX Prime</a>';`
 `}`
 `add_filter('admin_footer_text', 'remove_footer_admin');`
 
@@ -94,6 +94,5 @@ Depois de colocar essa função, copie e cole o
 seguinte código para o arquivo footer.php
 
 `<?php echo comicpress_copyright(); ?>`
-A função procura pela data do último artigo, mostrando depois o seu copyright 
 
 
