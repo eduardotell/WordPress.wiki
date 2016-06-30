@@ -54,8 +54,8 @@ todas as suas páginas.
 `}`
 
 `function custom_dashboard_help() {`
-`echo '<p>Olá e bem-vindo ao nosso painel de controlo! Precisa de ajuda? Contacte-nos <a `href="mailto:yourusername@gmail.com">aqui</a>. Para tutoriais interessantes em WordPress visite: <a `href="http://www.wordpress-love.com" target="_blank">Wordpress Love</a></p>';`
-}`
+`echo '<p>Olá e bem-vindo ao nosso painel de controlo! Precisa de ajuda? Contacte-nos <a` `href="mailto:yourusername@gmail.com">aqui</a>. Para tutoriais interessantes em WordPress visite: <a `href="http://www.wordpress-love.com" target="_blank">Wordpress Love</a></p>';`
+`}`
 
 ## # 07. Alterar o gravatar
 
