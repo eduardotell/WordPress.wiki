@@ -7,9 +7,12 @@ Slider: [Huge](https://wordpress.org/plugins/slider-image/)
 
 Controle: [Access Manager](https://br.wordpress.org/plugins/advanced-access-manager/)
 
+E-commerce: [WooCommerce](https://br.wordpress.org/plugins/woocommerce/)
 
-1 Plugin para E-commerce - WooCommerce
- 1 para MOIP - WooCommerce Moip 
+* MOIP: 
+* * PagSeguro 
+
+ 1 para - WooCommerce Moip 
  1 para PagSeguro - WooCommerce PagSeguro
  1 para CIELO - Cielo WooCommerce - Solução Webservice
  1 para Pagar.me - WooCommerce Pagar.me
