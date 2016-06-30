@@ -16,6 +16,9 @@ Pagamentos:
 * Pagar.me: [Pagar.me](https://wordpress.org/plugins/woocommerce-pagarme/)
 * Correios: [Correios](https://wordpress.org/plugins/woocommerce-correios/)
 
+1. * Correios: [Correios](https://wordpress.org/plugins/woocommerce-correios/)
+2. * Correios: [Correios](https://wordpress.org/plugins/woocommerce-correios/)
+
 1 para Correios - WooCommerce Correios
 1 para campos de CPF e etc. - WooCommerce Extra Checkout Fields for Brazil
 1 Plugin para Catálogo - WooCommerce Catalog
