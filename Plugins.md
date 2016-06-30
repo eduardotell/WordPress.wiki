@@ -4,7 +4,7 @@ Seo : [YOAST](https://wordpress.org/plugins/wordpress-seo/)
 Segurança: [WP Security](https://wordpress.org/plugins/all-in-one-wp-security-and-firewall/)
 
 Formulários: 
-[Form 7](https://br.wordpress.org/plugins/contact-form-7/)
+[Form 7](https://br.wordpress.org/plugins/contact-form-7/) ou 
 [Ninja](https://wordpress.org/plugins/ninja-forms/)
 
 Slider: [Huge](https://wordpress.org/plugins/slider-image/)
