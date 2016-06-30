@@ -9,15 +9,15 @@ Controle: [Access Manager](https://br.wordpress.org/plugins/advanced-access-mana
 
 E-commerce: [WooCommerce](https://br.wordpress.org/plugins/woocommerce/)
 
-* MOIP: 
-* * PagSeguro 
+Pagamentos:
+* MOIP: [Moip](https://wordpress.org/plugins/woocommerce-moip/screenshots/)
+* PagSeguro: [PagSeguro](https://wordpress.org/plugins/woocommerce-pagseguro/)
+* Cielo: [Cielo](https://br.wordpress.org/plugins/cielo-woocommerce/)
+* Pagar.me: [Pagar.me](https://wordpress.org/plugins/woocommerce-pagarme/)
+* Correios: [Correios](https://wordpress.org/plugins/woocommerce-correios/)
 
- 1 para - WooCommerce Moip 
- 1 para PagSeguro - WooCommerce PagSeguro
- 1 para CIELO - Cielo WooCommerce - Solução Webservice
- 1 para Pagar.me - WooCommerce Pagar.me
- 1 para Correios - WooCommerce Correios
- 1 para campos de CPF e etc. - WooCommerce Extra Checkout Fields for Brazil
+1 para Correios - WooCommerce Correios
+1 para campos de CPF e etc. - WooCommerce Extra Checkout Fields for Brazil
 1 Plugin para Catálogo - WooCommerce Catalog
 1 Plugin para formulários - Contact Form 7
 [10:10:34] Alexandre Täschner: Esses são os plug-ins, aí dá uma olhada, vê o que tu acha
