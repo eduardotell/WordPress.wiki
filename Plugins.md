@@ -1,8 +1,9 @@
-### 1 Seo
-YOAST Seo : [YOAST](https://wordpress.org/plugins/wordpress-seo/)
 
-### 2 Segurança
-[WP Security](https://wordpress.org/plugins/all-in-one-wp-security-and-firewall/)
+Seo : [YOAST](https://wordpress.org/plugins/wordpress-seo/)
+
+Segurança: [WP Security](https://wordpress.org/plugins/all-in-one-wp-security-and-firewall/)
+
+
 
 ### 3 Slider
 [Huge](https://wordpress.org/plugins/slider-image/)
