@@ -54,8 +54,7 @@ todas as suas páginas.
 `}`
 
 `function custom_dashboard_help() {`
-`echo '<p>Olá e bem-vindo ao nosso painel de controlo! Precisa de ajuda? Contacte-nos <a` `href="mailto:yourusername@gmail.com">aqui</a>. Para tutoriais interessantes em WordPress visite: <a `href="http://www.wordpress-love.com" target="_blank">Wordpress Love</a></p>';`
-`}`
+`echo '<p>Olá e bem-vindo ao nosso painel de controle! Precisa de ajuda? Contacte-nos <a` `href="mailto:infra@evosix.com.br">aqui</a>}`
 
 ## # 07. Alterar o gravatar
 
@@ -63,8 +62,7 @@ todas as suas páginas.
 `function newgravatar ($avatar_defaults) {`
 `$myavatar = get_bloginfo('template_directory') . '/images/gravatar.gif';`
 `$avatar_defaults[$myavatar] = "Wordpress-Love";`
-`return $avatar_defaults;`
-`}`
+`return $avatar_defaults;}`
 
 ## # 08. Copyright rodapé 
 
@@ -87,8 +85,7 @@ todas as suas páginas.
 `}`
 `$output = $copyright;`
 `}`
-`return $output;`
-`}`
+`return $output;}`
 
 Depois de colocar essa função, copie e cole o
 seguinte código para o arquivo footer.php
