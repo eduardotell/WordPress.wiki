@@ -3,13 +3,11 @@ Seo : [YOAST](https://wordpress.org/plugins/wordpress-seo/)
 
 Segurança: [WP Security](https://wordpress.org/plugins/all-in-one-wp-security-and-firewall/)
 
+Slider: [Huge](https://wordpress.org/plugins/slider-image/)
+
+Controle: [Access Manager](https://br.wordpress.org/plugins/advanced-access-manager/)
 
 
-### 3 Slider
-[Huge](https://wordpress.org/plugins/slider-image/)
-
-### 3 Slider
-1 Para Controle de usuário - Advanced Access Manager
 1 Plugin para E-commerce - WooCommerce
  1 para MOIP - WooCommerce Moip 
  1 para PagSeguro - WooCommerce PagSeguro
