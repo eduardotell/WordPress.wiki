@@ -1,7 +1,13 @@
-### 1 Plugin para SEO 
-YOAST : [YOAST](https://wordpress.org/plugins/wordpress-seo/)
-1 Plugin para Segurança - All In One WP Security & Firewall
-1 Slider - ? (Talvez não seja necessário por usar template pronta)
+### 1 Seo
+YOAST Seo : [YOAST](https://wordpress.org/plugins/wordpress-seo/)
+
+### 2 Segurança
+[WP Security](https://wordpress.org/plugins/all-in-one-wp-security-and-firewall/)
+
+### 3 Slider
+[Huge](https://wordpress.org/plugins/slider-image/)
+
+### 3 Slider
 1 Para Controle de usuário - Advanced Access Manager
 1 Plugin para E-commerce - WooCommerce
  1 para MOIP - WooCommerce Moip 
